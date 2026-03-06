@@ -1,0 +1,73 @@
+/* Nekoppuccin
+ * ~~~~~~~~~~~
+ * A twilight color scheme that works well for both dark and light mode
+ * Inspired by cattpuccin
+ *
+ * -NekoMimi
+*/
+
+:root{
+  /* ash dark color */
+  --ash: #251e2e;
+  --ashDark: #1f1927;
+  --ashDarker: #130f18;
+  --ashDarkest: #0e0713;
+
+  /* purr purple color */
+  --purple: #c6c1f0;
+  --purpleDark: #ada5f1;
+  --purpleDarker: #9d92ef;
+  --purpleDarkest: #907ded;
+  --s-purple: #cab9ef;
+  --s-purpleDark: #b896f0;
+  --s-purpleDarker: #b283ed;
+  --s-purpleDarkest: #a771eb;
+  --h-purple: #cb6af5;
+
+  /* assortment of picked accents for dark/light main elements */
+  --purple-ash-spectrum-0: #a399c8;
+  --purple-ash-spectrum-1: #7b6d8b;
+  --purple-ash-spectrum-2: #6f5873;
+  --purple-ash-spectrum-3: #3a3246;
+
+  --purple-text: #d7cdf4;
+  --purple-glow: #58336E;
+
+  /* clue blue color */
+  --blue: #b0cdea;
+  --blueDark: #9bbcef;
+  --blueDarker: #90b5ed;
+  --blueDarkest: #70a2ed;
+  --h-blue: #93b5ff;
+
+  /* clean green color */
+  --green: #c0e8b8;
+  --greenDark: #a0e277;
+  --greenDarker: #91d368;
+  --greenDarkest: #75c245;
+  --s-green: #b6fc9f;
+
+  /* bed red color */
+  --red: #e8b8b8;
+  --redDark: #eb9896;
+  --redDarker: #ee716e;
+  --redDarkest: #dd5d59;
+  --h-red: #ff5f5f;
+
+  /* mellow yellow color */
+  --yellow: #e8e0b8;
+  --yellowDark: #f5d27a;
+  --yellowDarker: #f2c452;
+  --yellowDarkest: #f1ba32;
+  --h-yellow: #f1c949;
+
+  /* accent colors for warn, fail, success */
+  --warn: #fab78e;
+  --warn-back: rgba(250, 179, 135, 0.15);
+
+  --error: var(--redDark);
+  --error-back: rgba(250, 117, 125, 0.15);
+
+  --success: var(--s-green);
+  --success-back: rgba(166, 227, 161, 0.15);
+}
